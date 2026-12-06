@@ -1,0 +1,16 @@
+{
+  "name": "Sania fermecată",
+  "short_name": "Sania fermecată",
+  "description": "Joc de Crăciun pentru preșcolari: ajută-l pe spiridușul Fulg să ducă darurile și să pregătească fursecuri pentru Moș Crăciun.",
+  "lang": "ro",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b1433",
+  "theme_color": "#16264f",
+  "icons": [
+    { "src": "iconita/iconita-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "iconita/iconita.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

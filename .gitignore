@@ -1,0 +1,39 @@
+# --- Cerința proiectului (doar locală) ---
+Cerinta/
+
+# --- Dependențe Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- IDE (JetBrains / VS Code) ---
+.idea/
+*.iml
+.vscode/
+
+# --- Python (unelte/genereaza_voce.py) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Capturi de ecran generate de unelte (captura.mjs, test-joc.mjs --capturi) ---
+capturi/
+captures/
+screenshots/
+
+# --- Arhive ---
+*.zip
+*.7z
+*.rar
+
+# --- Fișiere de sistem ---
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# --- Diverse ---
+*.log
+*.tmp
+.env

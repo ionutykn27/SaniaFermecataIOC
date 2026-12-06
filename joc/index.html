@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <title>Sania fermecată</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#16264f">
+  <link rel="icon" href="iconita/iconita.png">
+  <link rel="apple-touch-icon" href="iconita/iconita.png">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <div id="rama">
+    <div id="scena" aria-live="off">
+      <!-- conținutul fiecărui ecran -->
+      <div id="ecran"></div>
+
+      <!-- elemente care rămân pe toate ecranele -->
+      <div id="brad-progres" class="ascuns"></div>
+      <div id="reteta" class="ascuns"></div>
+      <div id="ghid" class="ascuns"></div>
+      <div id="fx"></div>
+      <div id="mana" class="ascuns"></div>
+      <button id="btn-repeta" class="ascuns" type="button" aria-label="Repetă instrucțiunea"></button>
+      <div id="subtitrare" class="ascuns"></div>
+      <div id="cortina"></div>
+
+      <!-- butonul pentru adulți: se ține apăsat 2 secunde -->
+      <button id="btn-adult" type="button" aria-label="Meniu pentru adulți (ține apăsat)"></button>
+      <div id="meniu-adult" class="ascuns">
+        <div class="cutie">
+          <h2>Meniu pentru adulți</h2>
+          <button type="button" data-act="continua">Înapoi la joc</button>
+          <button type="button" data-act="restart">Ia jocul de la capăt</button>
+          <button type="button" data-act="muzica">Muzică: pornită</button>
+          <button type="button" data-act="subtitrari">Subtitrări: pornite</button>
+          <button type="button" data-act="ecran">Ecran complet</button>
+          <button type="button" data-act="inchide">Închide jocul</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/texte.js"></script>
+  <script src="js/motor.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/grafica.js"></script>
+  <script src="js/grafica-decor.js"></script>
+  <script src="js/scene-inceput.js"></script>
+  <script src="js/scene-livrari.js"></script>
+  <script src="js/scene-bucatarie.js"></script>
+  <script src="js/scene-final.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

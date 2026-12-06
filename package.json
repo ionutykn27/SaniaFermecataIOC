@@ -1,0 +1,14 @@
+{
+  "name": "sania-fermecata",
+  "version": "1.0.0",
+  "description": "Sania fermecată - joc interactiv de Crăciun pentru preșcolari (HTML/CSS/JS, fără internet)",
+  "private": true,
+  "scripts": {
+    "test": "node unelte/test-joc.mjs && node unelte/test-joc.mjs --gresit && node unelte/test-joc.mjs --touch",
+    "voce": "python unelte/genereaza_voce.py",
+    "iconita": "node unelte/genereaza-iconita.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}
